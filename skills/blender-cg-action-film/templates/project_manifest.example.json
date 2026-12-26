@@ -1,0 +1,23 @@
+{
+  "project_name": "my_new_cg_action_short",
+  "perspective": "first_person",
+  "visual_style": "Dark fantasy moonlit ruins with rain-puddled wet flagstones, volumetric fire braziers, weathered steel PBR",
+  "character_model": "<ABSOLUTE_PATH_TO_NEW_CHARACTER.glb>",
+  "weapon_bone": "<FROM_RIG_REPORT_JSON>",
+  "duration_sec": 15.0,
+  "bake_fps": 60,
+  "render_fps": 30,
+  "samples": 40,
+  "resolution": [1920, 1080],
+  "letterbox_px": 92,
+  "motion_blur_shutter_ratio": 0.44,
+  "preview_3s_window": [4.5, 7.5],
+  "choreography_script": "./work/choreography.py",
+  "audio_plan": "./work/audio_plan.json",
+  "end_title": {
+    "en": "N E W   T I T L E",
+    "zh": "新 片 主 题 · 副 标 题",
+    "start_sec": 13.5
+  },
+  "choreography_notes": "MUST BE DESIGNED FROM SCRATCH FOR THIS CHARACTER — DO NOT REUSE PREVIOUS BOSS MOVES!"
+}

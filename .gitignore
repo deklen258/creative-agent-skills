@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Runtime / local user media
+jianying_work/
+*.mp4
+*.mov
+*.wav
+skills/jianying-talking-head-editor/assets/void_bgm.mp3
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,91 @@
+{
+  "duration": 14.6,
+  "seed": 2026,
+  "sfx_reverb_wet": 0.14,
+  "limiter_drive": 2.05,
+  "fade_in": 0.12,
+  "fade_out": 0.45,
+  "bus_gains": {
+    "bgm": 0.88,
+    "ambience": 0.90,
+    "sfx": 0.96,
+    "post_fx": 1.0
+  },
+  "bgm": [
+    {
+      "file": "<PATH_TO_BGM.mp3>",
+      "at": 0.0,
+      "trim_start": 0.0,
+      "dur": 2.25,
+      "fade_in": 0.02,
+      "fade_out": 0.35,
+      "gain": 0.88
+    },
+    {
+      "file": "<PATH_TO_BGM.mp3>",
+      "at": 1.92,
+      "trim_start": 12.32,
+      "dur": 3.82,
+      "fade_in": 0.30,
+      "fade_out": 0.14,
+      "gain": 0.76
+    }
+  ],
+  "bgm_sidechain": [
+    { "at": 1.68, "depth": 0.24, "width": 0.13 },
+    { "at": 6.96, "depth": 0.28, "width": 0.18 }
+  ],
+  "bgm_muffle_windows": [
+    {
+      "start": 4.72,
+      "end": 5.68,
+      "ramp_in": 0.10,
+      "ramp_out": 0.08,
+      "lp_freq": 440.0,
+      "order": 2,
+      "reverb_wet": 0.36,
+      "gain": 0.62
+    }
+  ],
+  "sfx_mute_windows": [
+    { "start": 4.72, "end": 5.69, "ramp_in": 0.03, "ramp_out": 0.02, "floor": 0.0 }
+  ],
+  "ambience": [
+    {
+      "file": "<PATH_TO_RAIN_LOOP.wav>",
+      "at": 0.0,
+      "dur": 12.0,
+      "fade_in": 0.2,
+      "fade_out": 0.5,
+      "filter": { "type": "hp", "freq": 220.0, "order": 2 },
+      "gain": 0.14
+    }
+  ],
+  "sfx": [
+    {
+      "file": "<PATH_TO_IMPACT.wav>",
+      "at": 1.65,
+      "dur": 1.6,
+      "normalize": 0.92,
+      "gain": 0.80,
+      "pan": 0.05
+    },
+    {
+      "synth": "sub_impact",
+      "at": 1.68,
+      "dur": 0.65,
+      "f0": 165.0,
+      "f1": 28.0,
+      "gain": 0.55
+    }
+  ],
+  "post_fx": [
+    {
+      "synth": "scifi_visor_lock",
+      "at": 5.525,
+      "dur": 0.42,
+      "gain": 1.35,
+      "pan": 0.04
+    }
+  ]
+}
